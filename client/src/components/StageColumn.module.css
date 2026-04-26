@@ -1,0 +1,109 @@
+.column {
+  background: #f0f2f8;
+  border: 1px solid #e2e5f0;
+  border-radius: 12px;
+  padding: 10px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 6px 10px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.stagePill {
+  font-size: 12px;
+  font-weight: 900;
+  color: #2a3442;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #e2e5f0;
+  background: #ffffff;
+  white-space: nowrap;
+}
+
+.stagePill[data-stage="APPLYING"] {
+  background: #fff3d6;
+  border-color: #ffe2a0;
+  color: #7a5a00;
+}
+
+.stagePill[data-stage="SCREENING"] {
+  background: #f0e7fb;
+  border-color: #d8c8fb;
+  color: #5a2a96;
+}
+
+.stagePill[data-stage="INTERVIEW"] {
+  background: #e3f0ff;
+  border-color: #bcd8ff;
+  color: #114c9a;
+}
+
+.stagePill[data-stage="TEST"] {
+  background: #e6fbf6;
+  border-color: #bff1e1;
+  color: #0b6b55;
+}
+
+.count {
+  font-size: 12px;
+  background: #ffffff;
+  border: 1px solid #e2e5f0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: #546174;
+}
+
+.detailBtn {
+  border: 0;
+  background: transparent;
+  font-size: 12px;
+  color: #6b778c;
+  cursor: pointer;
+  padding: 6px 6px;
+  border-radius: 10px;
+}
+
+.detailBtn:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  padding-bottom: 6px;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.body[data-over="true"] {
+  outline: 2px solid #dfe6f5;
+  outline-offset: 2px;
+}
+
+.addAssessment {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px dashed #cfd7eb;
+  background: transparent;
+  color: #3c556d;
+  cursor: pointer;
+}

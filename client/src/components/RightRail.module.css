@@ -1,0 +1,93 @@
+.rail {
+  grid-column: 3;
+  grid-row: 2;
+  background: #ffffff;
+  border-left: 1px solid #e7e9f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 4px;
+  gap: 10px;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.add {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  border: 0;
+  background: #111a2a;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.add:hover {
+  filter: brightness(0.98);
+}
+
+.iconBtn {
+  width: 26px;
+  height: 26px;
+  border-radius: 10px;
+  border: 1px solid #e2e5f0;
+  background: #ffffff;
+  cursor: pointer;
+  color: #425062;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+}
+
+.iconBtn:hover {
+  background: #f6f7fb;
+}
+
+.iconBtnActive {
+  border-color: #bfd0f7;
+  background: #edf3ff;
+  color: #2153a6;
+}
+
+.iconSvg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 720px) {
+  .rail {
+    display: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .rail {
+    width: 36px;
+    padding-left: 3px;
+    padding-right: 3px;
+  }
+
+  .add,
+  .iconBtn {
+    width: 24px;
+    height: 24px;
+  }
+
+  .iconSvg {
+    width: 12px;
+    height: 12px;
+  }
+}
